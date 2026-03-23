@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contacto | Clínica Dental Sonrisa Vital</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: #f4f9fb;
+    margin: 0;
+}
+
+
+header{
+    background: rgb(22, 46, 109);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+}
+
+.menu li{
+    margin: 0 15px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+}
+
+.menu a:hover{
+    color: #90e0ef;
+}
+
+.logo{
+    width: 60px;
+    border-radius: 50%;
+    border: 3px solid #00b4d8;
+    padding: 5px;
+    background: white;
+}
+
+
+h1{
+    text-align: center;
+    color: #023e8a;
+    margin-top: 30px;
+}
+
+form{
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    margin:30px auto;
+    background-color: #caf0f8;
+}
+
+label{
+    font-weight: bold;
+    color: #023e8a;
+}
+
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.fila{
+    display: flex;
+    gap: 10px;
+}
+
+.fila input{
+    flex: 1;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #023e8a;
+}
+
+.mensaje{
+    text-align: center;
+    font-weight: bold;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: rgb(22, 46, 109);
+    color: white;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+<ul class="menu">
+<li><a href="CLINICA DENTAL.html">Inicio</a></li>
+<li><a href="quienes somos.html">¿Quiénes somos?</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="equipo clinica.html">Equipo</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+<img src="implante.png" class="logo">
+
+</header>
+
+<h1>Agenda tu cita</h1>
+
+<form id="miformulario">
+
+<label>Nombre completo:</label>
+<div class="fila">
+<input type="text" id="apellidos" placeholder="Apellidos" required>
+<input type="text" id="nombres" placeholder="Nombres" required>
+</div>
+
+<label>Correo electrónico:</label>
+<input type="email" id="correo" required>
+
+<label>Teléfono:</label>
+<input type="text" id="telefono" required>
+
+<label>Fecha:</label>
+<input type="date" id="fecha" required>
+
+<label>Servicio:</label>
+<select id="servicio" required>
+<option value="">Selecciona</option>
+<option value="Limpieza Dental">Limpieza Dental</option>
+<option value="Ortodoncia">Ortodoncia</option>
+<option value="Blanqueamiento">Blanqueamiento</option>
+<option value="Extracción">Extracción</option>
+</select>
+
+<br><br>
+<button type="submit">Agendar cita</button>
+
+</form>
+
+<p class="mensaje" id="mensaje"></p>
+
+<footer>
+<p>© 2026 Clínica Dental Sonrisa Vital - Christopher Chable</p>
+</footer>
+
+<script>
+const url = "https://script.google.com/macros/s/AKfycbzReYYFmePwjPTutiDWjFVfqEBnHq4y-uq6tkt5chrLITR1814LGiDo1-p4idfkQC8n/exec";
+
+document.getElementById("miformulario")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const datos = {
+apellidos: document.getElementById("apellidos").value,
+nombres: document.getElementById("nombres").value,
+correo: document.getElementById("correo").value,
+telefono: document.getElementById("telefono").value,
+fecha: document.getElementById("fecha").value,
+servicio: document.getElementById("servicio").value
+};
+
+fetch(url, {
+method: "POST",
+body: JSON.stringify(datos)
+})
+.then(res => res.json())
+.then(data =>{
+document.getElementById("mensaje").innerHTML =
+"Cita agendada correctamente ✔️";
+document.getElementById("miformulario").reset();
+})
+.catch(error =>{
+document.getElementById("mensaje").innerHTML =
+"Error al enviar ❌";
+});
+
+});
+</script>
+
+</body>
+</html>

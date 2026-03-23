@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios | Clínica Dental Sonrisa Vital</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f9fb;
+
+           
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        
+        header {
+            background: rgb(22, 46, 109);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .menu li {
+            margin: 0 15px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .menu a:hover {
+            color: #90e0ef;
+        }
+
+        .logo {
+            width: 60px;
+            border-radius: 50%;
+            border: 3px solid #00b4d8;
+            padding: 5px;
+            background: white;
+        }
+
+        /* TÍTULO */
+        h1 {
+            text-align: center;
+            margin: 40px 0 10px;
+            color: #023e8a;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 600px;
+            margin: auto;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+       
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 20px 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 80px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+        }
+
+        .card p {
+            font-size: 14px;
+            margin-top: 10px;
+            color: #333;
+        }
+
+       
+        .extra {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .extra h2 {
+            color: #023e8a;
+            margin-bottom: 20px;
+        }
+
+        .beneficios {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .beneficios div {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+      
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgb(22, 46, 109);
+            color: white;
+            margin-top: auto; 
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="CLINICA DENTAL.html">Inicio</a></li>
+            <li><a href="quienes somos.html">¿Quiénes somos?</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="equipo clinica.html">Equipo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <img src="implante.png" class="logo" alt="Logo Clínica">
+
+</header>
+
+<h1>NUESTROS SERVICIOS</h1>
+
+<p class="intro">
+    Ofrecemos una variedad de servicios dentales diseñados para cuidar tu salud bucal 
+    y mejorar tu sonrisa con tecnología moderna y atención profesional.
+</p>
+
+<section class="servicios">
+
+    <div class="card">
+        <img src="salud-dental.png">
+        <h3>Limpieza Dental</h3>
+        <p>Eliminamos placa y sarro para mantener tu sonrisa saludable.</p>
+    </div>
+
+    <div class="card">
+        <img src="dentista.png">
+        <h3>Ortodoncia</h3>
+        <p>Corrección de la posición de tus dientes para una sonrisa perfecta.</p>
+    </div>
+
+    <div class="card">
+        <img src="blanqueamiento-dental.png">
+        <h3>Blanqueamiento</h3>
+        <p>Mejora el color de tus dientes y luce una sonrisa más brillante.</p>
+    </div>
+
+    <div class="card">
+        <img src="extraccion-dental.png">
+        <h3>Extracciones</h3>
+        <p>Procedimientos seguros para retirar piezas dentales dañadas.</p>
+    </div>
+
+</section>
+
+
+<section class="extra">
+    <h2>¿PPOR QUÉ ELEGIRNOS?</h2>
+
+    <div class="beneficios">
+        <div>
+            <h3>✔ Atención profesional</h3>
+            <p>Contamos con especialistas altamente capacitados.</p>
+        </div>
+
+        <div>
+            <h3>✔ Tecnología moderna</h3>
+            <p>Utilizamos equipos de última generación.</p>
+        </div>
+
+        <div>
+            <h3>✔ Trato humano</h3>
+            <p>Nos enfocamos en la comodidad y confianza del paciente.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Clínica Dental Sonrisa Vital - Christopher Chable</p>
+</footer>
+
+</body>
+</html>
